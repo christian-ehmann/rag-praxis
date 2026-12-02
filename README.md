@@ -34,6 +34,9 @@ flowchart LR
 
 ## Demo
 
+![Demo: Frage im Terminal](docs/img/demo.gif)
+
+
 ```
 $ python frage.py "Ich brauche einen gelben Schein"
 
