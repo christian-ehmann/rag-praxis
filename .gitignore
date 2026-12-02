@@ -1,0 +1,12 @@
+# Python-Umgebung und Zwischendateien
+.venv/
+__pycache__/
+*.pyc
+
+# Datenbanken, lassen sich mit index.py neu erzeugen
+db/
+db-*/
+
+# Geheimnisse, falls je welche dazukommen
+.env
+*.key
